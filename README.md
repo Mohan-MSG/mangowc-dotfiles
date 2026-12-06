@@ -5,4 +5,4 @@ yay -S rofi foot xdg-desktop-portal-wlr swaybg waybar wl-clip-persist cliphist w
 
 # Usage
 ```bash
-git clone https://codeberg.org/dsig/dotfiles-mangowc ~/.config
+git clone https://github.com/Mohan-MSG/mangowc-dotfiles.git ~/.config
